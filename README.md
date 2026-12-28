@@ -19,8 +19,7 @@ To investigate the attenuation of gamma radiation through aluminium using comput
 - Calculate the half-value layer.
 - Perform uncertainty analysis.
 
-## Current Progress
-Day 1: Initial Python implementation and attenuation graph using simulated data.
+
 
 ## Author
 Rohit Maurya
