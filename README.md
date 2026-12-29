@@ -19,7 +19,7 @@ To investigate the attenuation of gamma radiation through aluminium using comput
 - Calculate the half-value layer.
 - Perform uncertainty analysis.
 - Added logarithmic transformation, linear regression and R-squared analysis
-- Implemented gamma-ray attenuation parameter calculations and exponential fitting
+- Implemented gamma-ray attenuation parameter calculations and exponential fitting ,error bars
 
 
 
