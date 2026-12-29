@@ -5,6 +5,7 @@ Gamma-ray attenuation and experimental data analysis using Python
 
 ## Objective
 To investigate the attenuation of gamma radiation through aluminium using computational and scientific data analysis techniques.
+nuclear-physics,radiation-physics,error-propagation,poisson-statistics
 
 ## Tools and Libraries
 - Python
