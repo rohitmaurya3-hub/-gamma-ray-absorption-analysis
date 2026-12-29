@@ -18,6 +18,7 @@ To investigate the attenuation of gamma radiation through aluminium using comput
 - Determine linear and mass attenuation coefficients.
 - Calculate the half-value layer.
 - Perform uncertainty analysis.
+- Added logarithmic transformation, linear regression and R-squared analysis
 
 
 
